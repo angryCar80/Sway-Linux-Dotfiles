@@ -1,0 +1,12 @@
+# Editor temp files
+*~
+*.swp
+*.swo
+*.bak
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Cache / generated
+.cache/
